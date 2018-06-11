@@ -1,6 +1,6 @@
 ### Server Setting
 
-웹호스팅 맡기기. https://www.cafe24.com 접속합니다. 회원가입 후 용도에 맞는 호스팅 서버 구입합니다.
+웹호스팅 맡기기. https://www.cafe24.com 접속합니다. 회원가입 후 용도에 맞는 호스팅 서버를 구입합니다.
 
 ![server1](https://user-images.githubusercontent.com/23092226/41221642-ad1579a4-6d9f-11e8-9808-77205722de0d.PNG)
 
