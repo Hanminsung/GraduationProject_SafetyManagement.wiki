@@ -1,3 +1,1 @@
-## 건설현장 안전관리 어플리케이션 - '안전하단마리오' 위키페이지입니다.
-<br>
-made by - 가천대학교 소프트웨어학과 10조 유가은 한민성 홍명표
+Construction site safety management application '안전하단마리오'- wiki!
