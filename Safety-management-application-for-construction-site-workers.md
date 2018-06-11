@@ -20,4 +20,4 @@
 
 ## Demo
 <embed src="http://www.youtube.com/v/bxC-WeiHo0E?version=3&hl=ko_KR" type="application/x-shockwave-flash" width="640" height="360" x-allowscriptaccess="always" allowfullscreen="true">
-[![Video Label](http://img.youtube.com/vi/bxC-WeiHo0E/0.jpg)](https://youtu.be/bxC-WeiHo0E?t=0s)
+[![Video Label](https://www.youtube.com/watch?v=bxC-WeiHo0E&feature=youtu.be/0.jpg)](https://youtu.be/bxC-WeiHo0E?t=0s)
