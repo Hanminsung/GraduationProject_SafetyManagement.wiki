@@ -1,4 +1,4 @@
-안전관리자 부분입니다. 스레드를 통해 서버에서 오는 response 를 계속 기다리고, response 가 도착하면 미리 만들어 놓은 object의 list로 만든 후 뷰에 보여주는 부분입니다.
+Safety manager part. It waits for a response from the server through a thread, and when the response arrives, it creates a list of objects that are already created and then displays it in the view.
 <pre><code>@Override
         protected Void doInBackground(Void... unused) {
             Response.Listener<String> responseListener = new Response.Listener<String>() {
@@ -45,7 +45,8 @@
         }</code></pre>
 
 <br><br>
-다음은 장비착용여부가 변경되었을 시 근로자의 뷰를 변경하고 서버에 data를 전송하는 부분입니다.
+
+The next part is to change the view of the worker when the equipment is changed or not and send the data to the server.
 <pre><code>@Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
