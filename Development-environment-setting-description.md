@@ -16,7 +16,6 @@ database는 MySQL 어드민을 이용하여 구조에 맞는 table 을 서버에
 안드로이드 프로젝트를 생성 한 후 하나의 라이브러리를 추가해야 합니다. volley 라이브러리는 http 즉 네트워크통신과 관련된 라이브러리입니다. 서버 database와 연결할 때 필요하기 때문에 추가합니다. 추가 후 sync now 를 클락하여 sync를 맞춰줍니다.
 
 ### Beacon Setting
-![beacon1](https://user-images.githubusercontent.com/23092226/41221650-afd4887e-6d9f-11e8-80fd-c6f295a0cc6d.png)
-![beacon2](https://user-images.githubusercontent.com/23092226/41221652-b00fd492-6d9f-11e8-902c-d358f8f77513.PNG)
+![beacon3](https://user-images.githubusercontent.com/23092226/41221997-c7be0d24-6da0-11e8-8bcb-1557acd8a1e9.png)
 
 hm-10 블루투스 칩을이용하여 간단한 비콘을 제작합니다. hm-10 모듈을 블루투스 통신이 되는 칩입니다. 칩을 주기적인 신호를 쏴주는 비콘으로 바꾸기 위해 몇가지 작업이 필요합니다. Aruduino를 이용하여 연결을 확인하고 시리얼 모니터를 이용하여 비콘으로 세팅합니다. 장비식별 ID는 비콘의 ID number 에서 특정부분을 사용합니다.
