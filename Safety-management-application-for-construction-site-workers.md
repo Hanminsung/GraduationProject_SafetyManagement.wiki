@@ -19,5 +19,4 @@
 ![dbst](https://user-images.githubusercontent.com/23092226/41218170-22770cae-6d95-11e8-8e26-eb45362ca939.png)<br>
 
 ## Demo
-[![demo](https://img.youtube.com/vi/bxC-WeiHo0E/0.jpg)](https://www.youtube.com/watch?v=bxC-WeiHo0E)
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bxC-WeiHo0E" frameborder="0">
+[![demo](https://user-images.githubusercontent.com/23092226/41219445-49888c38-6d99-11e8-877b-d9887b89fbf4.PNG)](https://www.youtube.com/watch?v=bxC-WeiHo0E)
