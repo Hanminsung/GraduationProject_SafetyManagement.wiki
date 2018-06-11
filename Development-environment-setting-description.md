@@ -1,6 +1,7 @@
 ### 1. 서버세팅
 <br>
-웹호스팅 맡기기. https://www.cafe24.com 접속합니다. 회원가입 후 용도에 맞는 호스팅 서버 구입합니다. <br>
+웹호스팅 맡기기. https://www.cafe24.com 접속합니다. 회원가입 후 용도에 맞는 호스팅 서버 구입합니다.
+<br>
 ![server1](https://user-images.githubusercontent.com/23092226/41221642-ad1579a4-6d9f-11e8-9808-77205722de0d.PNG)
 <br><br>
 실제 모든 사용자가 같은 database를 이용 할 수 있도록 하기 위해서 구입하였습니다.<br>
